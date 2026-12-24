@@ -1,0 +1,23 @@
+Package: paretoRSM
+Type: Package
+Title: Pareto-Efficient Three-Level Designs for Screening and Response Surface Estimation
+Version: 0.1.0
+Authors@R: c(
+    person("Shayan", "Sareen", role = "aut"),
+    person("Tanmoy", "Ghosh", role = "aut"),
+    person("Rakhi", "Singh", role = c("aut", "cre"), email = "rakhi@smail.iitm.ac.in",
+           comment = c(ORCID = "0000-0003-3469-295X")),
+    person("Rahul", "Ghosh", role = "aut"))
+Description: Computes the heredity estimation criterion (HEC) and the heredity
+    selection criterion (HSC) of a three-level design for the second-order model,
+    constructs designs on the Pareto front of the two criteria by coordinate
+    exchange and row exchange for any number of factors and runs, chooses a
+    design from the front by a screening simulation, and selects active terms
+    by the lasso with k-means thresholding and BIC. Contains a catalogue of
+    designs for 4 to 8 factors.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: Rcpp, glmnet, stats, utils
+LinkingTo: Rcpp, RcppArmadillo
+Config/roxygen2/version: 8.1.2
