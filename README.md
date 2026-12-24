@@ -2,7 +2,7 @@
 
 Three-level designs for screening and response surface estimation in one experiment, when the active terms of the second-order model are selected by the lasso.
 
-The package accompanies the paper "Pareto-Efficient Designs for Screening and Response Surface Estimation" by Shayan Sareen, Tanmoy Ghosh, Rakhi Singh and Rahul Ghosh. With it you can
+The package accompanies the paper "Pareto-Efficient Designs for Screening and Response Surface Estimation" by [Shayan Sareen](https://github.com/stylishkabutar), [Tanmoy Ghosh](https://github.com/tanmoyghosh704-lang), [Rakhi Singh](https://github.com/agrakhi) and [Rahul Ghosh](https://github.com/mail2rahulghosh007-coder). With it you can
 
 - use a stored design for 4 to 8 factors,
 - create a new design for another number of factors or runs,
