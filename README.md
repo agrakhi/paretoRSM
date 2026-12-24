@@ -13,7 +13,7 @@ The package accompanies the paper "Pareto-Efficient Designs for Screening and Re
 
 ```r
 install.packages("remotes")
-remotes::install_github("USERNAME/paretoRSM")
+remotes::install_github("agrakhi/paretoRSM")
 ```
 
 The package contains C++ code. On Windows, install [Rtools](https://cran.r-project.org/bin/windows/Rtools/) first.
